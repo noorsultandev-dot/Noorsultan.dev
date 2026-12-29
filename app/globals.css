@@ -26,6 +26,27 @@ body {
   border-radius: 4px;
 }
 
+/* Oversized display type: hollow outline variant */
+.outline-text {
+  color: transparent;
+  -webkit-text-stroke: 2px rgba(255, 255, 255, 0.55);
+}
+@media (max-width: 640px) {
+  .outline-text {
+    -webkit-text-stroke-width: 1.3px;
+  }
+}
+
+/* Rotating badge in the hero */
+.spin-slow {
+  animation: spin-slow 16s linear infinite;
+}
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
 .marquee-track {
   display: flex;
   width: max-content;
@@ -41,7 +62,8 @@ body {
   html {
     scroll-behavior: auto;
   }
-  .marquee-track {
+  .marquee-track,
+  .spin-slow {
     animation: none;
   }
 }
