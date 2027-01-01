@@ -10,8 +10,8 @@ const education = [
 
 function CurrentBadge() {
   return (
-    <span className="inline-flex items-center gap-2 rounded-full bg-accent/10 px-3 py-1 text-xs font-medium text-accent">
-      <span className="h-1.5 w-1.5 rounded-full bg-accent" /> Current
+    <span className="inline-flex items-center gap-2 rounded-full bg-[linear-gradient(90deg,#00e5ff,#ff2e4d)] px-3 py-1 text-xs font-bold text-white shadow-[0_0_20px_rgba(255,46,77,0.55)]">
+      <span className="h-1.5 w-1.5 rounded-full bg-white" /> Current
     </span>
   );
 }
@@ -61,7 +61,7 @@ export default function Experience() {
     <section className="mx-auto max-w-6xl px-5 pb-24 sm:px-8 sm:pb-32">
       <div className="border-t border-white/10">
         {experience.map((e) => (
-          <Reveal key={e.hash} className="grid gap-4 border-b border-white/10 py-10 md:grid-cols-[220px_1fr] md:gap-10">
+          <Reveal key={e.hash} className="glass-card mb-6 grid gap-4 rounded-[28px] p-7 transition duration-300 hover:border-accent/50 hover:shadow-[0_0_40px_rgba(41,121,255,0.4)] sm:p-9 md:grid-cols-[220px_1fr] md:gap-10">
             <div>
               <p className="mb-3 text-sm text-neutral-500">{e.period}</p>
               {e.current && <CurrentBadge />}
@@ -72,7 +72,7 @@ export default function Experience() {
               <ul className="mt-5 space-y-2.5">
                 {e.points.map((p) => (
                   <li key={p} className="flex gap-3 text-[15px] leading-relaxed text-neutral-400">
-                    <span className="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-accent" />
+                    <span className="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full bg-neonred shadow-[0_0_10px_rgba(255,46,77,0.9)]" />
                     {p}
                   </li>
                 ))}

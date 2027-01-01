@@ -6,12 +6,12 @@ import { moreProjects } from "./projects-more";
 export const profile = {
   name: "Noor Sultan",
   handle: "NS.dev",
-  role: "Web Developer",
-  titles: ["WordPress Developer", "Shopify Developer", "Website Security Specialist"],
+  role: "Full-Stack Developer & Designer",
+  titles: ["Full-Stack Developer", "Graphic & UI Designer", "WordPress Developer", "Shopify Developer", "Website Security Specialist"],
   location: "Lahore, Pakistan",
   experience: "2+ Years",
   email: "noorsultan.dev@gmail.com",
-  linkedin: "https://www.linkedin.com/in/noor-sultan-dev",
+  linkedin: "https://www.linkedin.com/in/noor-sultan-dev6000/",
   github: "https://github.com/noorsultandev-dot",
   status: "Available for Opportunities",
   languages: ["English", "Urdu", "Punjabi"],
@@ -22,7 +22,7 @@ export const profile = {
 export const heroSnippets = {
   developer: `const developer = {
   name: "Noor Sultan",
-  role: "Web Developer",
+  role: "Full-Stack Developer & Designer",
   experience: "2+ Years",
   passion: "Building Digital Experiences"
 };`,

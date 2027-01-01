@@ -26,7 +26,7 @@ export default function ProjectsPage() {
               <span className="text-accent">{clientProjects.length}</span> — Projects
             </p>
             <h1 className="mt-4 max-w-4xl text-5xl font-medium leading-none tracking-[-0.03em] text-white sm:text-7xl">
-              Client sites I&apos;ve <span className="font-serif font-normal italic text-accent">built</span>.
+              Client sites I&apos;ve <span className="neon-text font-serif font-normal italic">built</span>.
             </h1>
             <p className="mb-14 mt-6 max-w-xl text-lg leading-relaxed text-neutral-400">
               Websites on WordPress, Shopify, GoHighLevel and HubSpot, plus custom-coded and AI-built sites, from a government programme to a
@@ -40,11 +40,11 @@ export default function ProjectsPage() {
         <section className="border-t border-white/10">
           <Reveal className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 px-5 py-20 sm:px-8 md:flex-row md:items-center">
             <h2 className="text-4xl font-medium leading-tight tracking-tight text-white sm:text-5xl">
-              Your project could be <span className="font-serif font-normal italic text-accent">next</span>.
+              Your project could be <span className="neon-text font-serif font-normal italic">next</span>.
             </h2>
             <Link
               href="/contact"
-              className="shrink-0 rounded-full bg-accent px-7 py-3.5 text-[15px] font-semibold text-black transition-transform hover:-translate-y-0.5"
+              className="btn-neon shrink-0 rounded-full px-7 py-3.5 text-[15px] font-semibold transition hover:-translate-y-0.5"
             >
               Get in touch →
             </Link>

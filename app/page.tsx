@@ -426,9 +426,51 @@ export default function Home() {
           </div>
         </section>
 
+
+        {/* ------------------------------------------------ DESIGN */}
+        <section className="relative overflow-hidden">
+          <div className="pointer-events-none absolute right-[-10%] top-0 h-[420px] w-[520px] rounded-full bg-neonred/25 blur-[150px]" aria-hidden />
+          <div className="pointer-events-none absolute left-[-8%] bottom-0 h-[380px] w-[480px] rounded-full bg-accent/20 blur-[150px]" aria-hidden />
+          <div className="relative mx-auto max-w-7xl px-5 py-28 sm:px-8 sm:py-36">
+            <SectionLabel index="03" label="Graphic & UI Design" />
+            <Reveal delay={0.05}>
+              <h2 className="mt-8 max-w-4xl text-5xl font-semibold leading-[1.02] tracking-[-0.03em] text-white sm:text-7xl">
+                Designed like a <span className="neon-text font-serif font-normal italic">brand</span>.
+                <br />
+                Built like a product.
+              </h2>
+              <p className="mt-6 max-w-2xl text-lg leading-relaxed text-neutral-400">
+                I don&apos;t just code layouts — I design the visual identity around them: interfaces, graphics and
+                brand assets that make a business look premium before a single word is read.
+              </p>
+            </Reveal>
+            <div className="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {[
+                { n: "01", t: "UI / UX Design", d: "Clean, conversion-focused interfaces with clear hierarchy, spacing and motion.", tags: ["Web UI", "Landing Pages", "Design Systems"] },
+                { n: "02", t: "Graphic Design", d: "Social posts, banners, thumbnails and marketing graphics with a consistent brand look.", tags: ["Social Media", "Banners", "Ads Creative"] },
+                { n: "03", t: "Brand Identity", d: "Color, typography and visual direction that make your business instantly recognizable.", tags: ["Logo Direction", "Color & Type", "Brand Kits"] },
+                { n: "04", t: "Motion & Animation", d: "Micro-interactions and Lottie animations that bring interfaces to life.", tags: ["Lottie", "Micro-interactions", "Hero Motion"] },
+              ].map((c, i) => (
+                <Reveal key={c.n} delay={i * 0.06}>
+                  <article className="glass-card group h-full rounded-[28px] p-8 transition duration-500 hover:-translate-y-1.5 hover:border-neonred/60 hover:shadow-[0_0_40px_rgba(255,46,77,0.5),0_0_90px_rgba(0,229,255,0.35)]">
+                    <p className="neon-text font-mono text-sm font-bold">{c.n}</p>
+                    <h3 className="mt-12 text-2xl font-semibold tracking-tight text-white">{c.t}</h3>
+                    <p className="mt-3 text-[15px] leading-relaxed text-neutral-400">{c.d}</p>
+                    <ul className="mt-6 flex flex-wrap gap-2">
+                      {c.tags.map((t) => (
+                        <li key={t} className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 text-xs text-neutral-300">{t}</li>
+                      ))}
+                    </ul>
+                  </article>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* ------------------------------------------------ MANIFESTO + PROCESS */}
         <section className="mx-auto max-w-7xl px-5 py-28 sm:px-8 sm:py-36">
-          <SectionLabel index="03" label="How I work" />
+          <SectionLabel index="04" label="How I work" />
           <Reveal delay={0.05}>
             <p className="mt-10 max-w-5xl text-4xl font-medium leading-[1.15] tracking-[-0.02em] text-white sm:text-6xl">
               Most developers build websites. I build them,{" "}
@@ -458,7 +500,7 @@ export default function Home() {
         {/* ------------------------------------------------ EXPERIENCE */}
         <section className="border-t border-white/10">
           <div className="mx-auto max-w-7xl px-5 py-28 sm:px-8 sm:py-36">
-            <SectionLabel index="04" label="Experience" />
+            <SectionLabel index="05" label="Experience" />
             <Reveal delay={0.05}>
               <h2 className="mt-8 text-5xl font-medium tracking-[-0.03em] text-white sm:text-7xl">
                 Where I&apos;ve <span className="font-serif font-normal italic text-accent">worked</span>.

@@ -22,6 +22,11 @@ const services = [
   },
   {
     n: "04",
+    title: "Graphic & UI design",
+    text: "UI design, landing-page visuals, banners and brand graphics that make products look premium and convert.",
+  },
+  {
+    n: "05",
     title: "Funnels & migrations",
     text: "GoHighLevel and HubSpot builds, and moves between platforms that keep your SEO intact.",
   },
@@ -53,13 +58,13 @@ function Story() {
 function Services({ wide = false }: { wide?: boolean }) {
   return (
     <div
-      className={`grid gap-px self-start overflow-hidden rounded-2xl border border-white/10 bg-white/10 sm:grid-cols-2 ${
+      className={`grid gap-4 self-start sm:grid-cols-2 ${
         wide ? "lg:grid-cols-4" : ""
       }`}
     >
       {services.map((s, i) => (
-        <Reveal key={s.n} delay={i * 0.06} className="bg-bg p-7 transition-colors hover:bg-card">
-          <p className="font-mono text-xs text-accent">{s.n}</p>
+        <Reveal key={s.n} delay={i * 0.06} className="glass-card rounded-3xl p-7 transition duration-300 hover:-translate-y-1 hover:border-accent/60 hover:shadow-[0_0_36px_rgba(0,229,255,0.35)]">
+          <p className="neon-text font-mono text-sm font-bold">{s.n}</p>
           <h3 className="mt-8 text-xl font-medium tracking-tight text-white">{s.title}</h3>
           <p className="mt-3 text-[15px] leading-relaxed text-neutral-400">{s.text}</p>
         </Reveal>
@@ -100,13 +105,13 @@ export default function About() {
     <section className="mx-auto max-w-6xl px-5 pb-24 sm:px-8 sm:pb-32">
       <div className="grid gap-12 lg:grid-cols-[340px_1fr] lg:gap-20">
         <Reveal>
-          <div className="relative aspect-[4/5] w-full max-w-[340px] overflow-hidden rounded-[24px] bg-neutral-800">
+          <div className="neon-ring relative aspect-[4/5] w-full max-w-[340px] overflow-hidden rounded-[28px] shadow-[0_0_44px_rgba(41,121,255,0.55)]">
             <Image
               src="/portrait.png"
               alt="Portrait of Noor Sultan"
               fill
               sizes="340px"
-              className="object-cover object-top grayscale"
+              className="object-cover object-top"
             />
           </div>
         </Reveal>
@@ -146,7 +151,7 @@ export default function About() {
                 {g.items.map((s) => (
                   <li
                     key={s}
-                    className="rounded-full border border-white/10 px-3.5 py-1.5 text-sm text-neutral-200 transition-colors hover:border-accent hover:text-accent"
+                    className="rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-1.5 text-sm text-neutral-200 transition hover:border-neonred/70 hover:text-white hover:shadow-[0_0_18px_rgba(255,46,77,0.45)]"
                   >
                     {s}
                   </li>

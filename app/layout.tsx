@@ -14,13 +14,15 @@ const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", displ
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://noorsultan.dev"),
-  title: "Noor Sultan — Full-Stack Developer & Designer",
+  title: "Noor Sultan — Full-Stack Developer & Graphic / UI Designer",
   description:
     "Noor Sultan is a Lahore-based full-stack developer and designer building fast, secure, high-converting websites: WordPress, Shopify, GoHighLevel, HubSpot and custom React builds, plus hacked-site recovery and website security.",
   keywords: [
     "Noor Sultan",
     "Full-Stack Developer",
     "Web Designer",
+    "Graphic Designer",
+    "UI Designer",
     "WordPress Developer",
     "Shopify Developer",
     "GoHighLevel Developer",
@@ -29,7 +31,7 @@ export const metadata: Metadata = {
     "Lahore",
   ],
   openGraph: {
-    title: "Noor Sultan — Full-Stack Developer & Designer",
+    title: "Noor Sultan — Full-Stack Developer & Graphic / UI Designer",
     description:
       "Websites that are fast, secure and built to convert — designed, built and protected end to end.",
     type: "website",

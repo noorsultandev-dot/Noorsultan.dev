@@ -30,8 +30,9 @@ export default function Nav() {
       }`}
     >
       <nav className="mx-auto flex h-[72px] max-w-6xl items-center justify-between px-5 sm:px-8">
-        <Link href="/" className="text-lg font-semibold tracking-tight text-white">
-          NS<span className="text-accent">.dev</span>
+        <Link href="/" className="flex items-center gap-3 text-lg font-bold tracking-tight text-white">
+          <span className="grid h-10 w-10 place-items-center rounded-xl bg-[linear-gradient(135deg,#00e5ff,#2979ff_55%,#ff2e4d)] text-sm font-black text-white shadow-[0_0_24px_rgba(41,121,255,0.75)]">N</span>
+          <span>NOOR<span className="neon-text"> SULTAN</span></span>
         </Link>
         <ul className="hidden items-center gap-9 md:flex">
           {links.map((l) => {
@@ -44,7 +45,7 @@ export default function Nav() {
                   className={`relative text-sm transition-colors hover:text-white ${active ? "text-white" : "text-neutral-400"}`}
                 >
                   {l.label}
-                  {active && <span className="absolute -bottom-2 left-0 h-px w-full bg-accent" />}
+                  {active && <span className="absolute -bottom-2 left-0 h-[2px] w-full rounded bg-[linear-gradient(90deg,#00e5ff,#ff2e4d)] shadow-[0_0_12px_rgba(0,229,255,0.9)]" />}
                 </Link>
               </li>
             );
@@ -52,7 +53,7 @@ export default function Nav() {
         </ul>
         <Link
           href="/contact"
-          className="hidden rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-black transition-transform hover:-translate-y-0.5 md:inline-block"
+          className="btn-neon hidden rounded-full px-5 py-2.5 text-sm font-semibold transition hover:-translate-y-0.5 md:inline-block"
         >
           Let&apos;s talk
         </Link>

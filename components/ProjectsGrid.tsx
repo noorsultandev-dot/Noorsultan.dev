@@ -25,11 +25,11 @@ export default function ProjectsGrid() {
               onClick={() => setTab(t)}
               className={`whitespace-nowrap rounded-full border px-5 py-2.5 text-sm font-medium transition-colors ${
                 tab === t
-                  ? "border-accent bg-accent text-black"
+                  ? "btn-neon border-transparent"
                   : "border-white/15 text-neutral-300 hover:border-white/40 hover:text-white"
               }`}
             >
-              {t} <span className={tab === t ? "text-black/60" : "text-neutral-500"}>{count(t)}</span>
+              {t} <span className={tab === t ? "text-white/80" : "text-neutral-500"}>{count(t)}</span>
             </button>
           ))}
         </div>
@@ -42,7 +42,7 @@ export default function ProjectsGrid() {
           ))}
         </div>
       ) : (
-        <div className="rounded-2xl border border-dashed border-white/15 px-6 py-20 text-center" role="tabpanel">
+        <div className="glass-card rounded-[28px] px-6 py-20 text-center" role="tabpanel">
           <p className="text-2xl font-medium tracking-tight text-white">{tab} projects are coming soon.</p>
           <p className="mx-auto mt-3 max-w-md text-neutral-400">
             I&apos;m adding these to the site. If you&apos;d like to see examples now, send me a message.

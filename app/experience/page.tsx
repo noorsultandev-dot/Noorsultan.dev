@@ -20,11 +20,11 @@ export default function ExperiencePage() {
           label="Experience"
           intro="2 years and 7 months across three companies, building, securing and maintaining client websites."
         >
-          Where I&apos;ve <span className="font-serif font-normal italic text-accent">worked</span>.
+          Where I&apos;ve <span className="neon-text font-serif font-normal italic">worked</span>.
         </PageHeader>
         <Experience />
         <CtaBand>
-          Need this experience on your <span className="font-serif font-normal italic text-accent">project</span>?
+          Need this experience on your <span className="neon-text font-serif font-normal italic">project</span>?
         </CtaBand>
       </main>
       <Footer />

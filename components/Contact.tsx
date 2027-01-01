@@ -17,7 +17,7 @@ export default function Contact() {
   };
 
   const field =
-    "w-full border-b border-white/15 bg-transparent py-3.5 text-base text-white placeholder:text-neutral-600 outline-none transition-colors focus:border-accent";
+    "w-full rounded-2xl border border-white/15 bg-white/[0.04] px-4 py-3.5 text-base text-white placeholder:text-neutral-500 outline-none transition focus:border-accent focus:shadow-[0_0_22px_rgba(0,229,255,0.35)]";
 
   return (
     <section className="mx-auto grid max-w-6xl gap-16 px-5 pb-24 pt-36 sm:px-8 sm:pb-32 sm:pt-44 lg:grid-cols-2">
@@ -29,7 +29,7 @@ export default function Contact() {
           <span className="text-accent">/</span> Contact
         </p>
         <h1 className="mt-4 text-5xl font-medium leading-none tracking-[-0.03em] text-white sm:text-7xl">
-          Let&apos;s build something <span className="font-serif font-normal italic text-accent">good</span>.
+          Let&apos;s build something <span className="neon-text font-serif font-normal italic">great</span>.
         </h1>
         <p className="mt-6 max-w-md text-lg leading-relaxed text-neutral-400">
           Need a new site, a store, a migration, or a hacked site cleaned up? Tell me what&apos;s going on.
@@ -66,7 +66,7 @@ export default function Contact() {
       </Reveal>
 
       <Reveal delay={0.1} className="lg:pt-24">
-        <form onSubmit={submit} className="rounded-3xl border border-white/10 bg-card p-7 sm:p-10">
+        <form onSubmit={submit} className="neon-ring rounded-[32px] p-7 shadow-[0_0_50px_rgba(41,121,255,0.45)] sm:p-10">
           <label className="block">
             <span className="text-sm text-neutral-500">Your name</span>
             <input
@@ -101,7 +101,7 @@ export default function Contact() {
           </label>
           <button
             type="submit"
-            className="mt-9 w-full rounded-full bg-accent py-4 text-[15px] font-semibold text-black transition-transform hover:-translate-y-0.5"
+            className="btn-neon mt-9 w-full rounded-full py-4 text-[15px] font-semibold transition hover:-translate-y-0.5"
           >
             Send message →
           </button>

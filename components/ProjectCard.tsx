@@ -73,7 +73,7 @@ export default function ProjectCard({ p, delay = 0 }: { p: ClientProject; delay?
         rel={p.url ? "noopener noreferrer" : undefined}
         className="group block"
       >
-        <div className="overflow-hidden rounded-2xl border border-white/10 bg-card p-3 transition-colors group-hover:border-accent/50 sm:p-4">
+        <div className="glass-card overflow-hidden rounded-[26px] p-3 transition duration-500 group-hover:-translate-y-1.5 group-hover:border-accent/60 group-hover:shadow-[0_0_44px_rgba(0,229,255,0.4),0_0_90px_rgba(255,46,77,0.3)] sm:p-4">
           <div className="overflow-hidden rounded-xl">
             <div className="transition-transform duration-700 group-hover:scale-[1.03]">
               <SitePreview p={p} />
@@ -83,12 +83,12 @@ export default function ProjectCard({ p, delay = 0 }: { p: ClientProject; delay?
         <div className="mt-5 flex items-start justify-between gap-6">
           <div>
             <h3 className="text-2xl font-medium tracking-tight text-white">{p.client}</h3>
-            <p className="mt-1 text-sm text-neutral-500">
+            <p className="mt-1 text-sm text-accent/90">
               {p.industry} · {p.location} · {p.platform}
             </p>
           </div>
           <span
-            className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-white/15 text-white transition-all group-hover:border-accent group-hover:bg-accent group-hover:text-black"
+            className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-white/15 text-white transition-all group-hover:border-transparent group-hover:bg-[linear-gradient(135deg,#00e5ff,#ff2e4d)] group-hover:shadow-[0_0_24px_rgba(255,46,77,0.7)]"
             aria-hidden
           >
             ↗
