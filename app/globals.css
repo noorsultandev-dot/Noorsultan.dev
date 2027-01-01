@@ -2,68 +2,66 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --neon-cyan: #00e5ff;
+  --neon-blue: #2979ff;
+  --neon-red: #ff2e4d;
+}
+
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 80px;
-  background: #0a0a0a;
+  background: #020617;
 }
 
 body {
-  background: #0a0a0a;
-  color: #ededed;
+  background:
+    radial-gradient(900px 520px at 85% -5%, rgba(41, 121, 255, 0.16), transparent 60%),
+    radial-gradient(760px 480px at -10% 18%, rgba(255, 46, 77, 0.1), transparent 60%),
+    #020617;
+  color: #eaf6ff;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
 
 ::selection {
-  background: #c6f432;
-  color: #0a0a0a;
+  background: #00e5ff;
+  color: #020617;
 }
 
 :focus-visible {
-  outline: 2px solid #c6f432;
+  outline: 2px solid #ff2e4d;
   outline-offset: 3px;
   border-radius: 4px;
 }
 
-/* Oversized display type: hollow outline variant */
 .outline-text {
   color: transparent;
-  -webkit-text-stroke: 2px rgba(255, 255, 255, 0.55);
+  -webkit-text-stroke: 2px rgba(0, 229, 255, 0.72);
+  text-shadow: 0 0 42px rgba(41, 121, 255, 0.35);
 }
 @media (max-width: 640px) {
-  .outline-text {
-    -webkit-text-stroke-width: 1.3px;
-  }
+  .outline-text { -webkit-text-stroke-width: 1.3px; }
 }
 
-/* Rotating badge in the hero */
-.spin-slow {
-  animation: spin-slow 16s linear infinite;
+.neon-text {
+  background: linear-gradient(92deg, #00e5ff 0%, #2979ff 52%, #ff2e4d 105%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
-@keyframes spin-slow {
-  to {
-    transform: rotate(360deg);
-  }
-}
+
+.spin-slow { animation: spin-slow 16s linear infinite; }
+@keyframes spin-slow { to { transform: rotate(360deg); } }
 
 .marquee-track {
   display: flex;
   width: max-content;
   animation: marquee 45s linear infinite;
 }
-@keyframes marquee {
-  to {
-    transform: translateX(-50%);
-  }
-}
+@keyframes marquee { to { transform: translateX(-50%); } }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-  .marquee-track,
-  .spin-slow {
-    animation: none;
-  }
+  html { scroll-behavior: auto; }
+  .marquee-track, .spin-slow { animation: none; }
 }

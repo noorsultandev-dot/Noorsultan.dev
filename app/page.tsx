@@ -9,7 +9,7 @@ import type { ClientProject } from "@/lib/data";
 /* ------------------------------------------------------------------ */
 /*  Noor Sultan — homepage                                             */
 /*  Full-stack developer & designer. Editorial, oversized type,        */
-/*  lime-on-black, real client work up front.                          */
+/*  neon cyan / blue / red on deep navy, real client work up front.                          */
 /* ------------------------------------------------------------------ */
 
 const featuredRepos = [
@@ -124,7 +124,7 @@ function WorkCard({ p, index, large = false }: { p: ClientProject; index: number
             {p.platform}
           </span>
           <span
-            className="absolute right-5 top-5 grid h-12 w-12 place-items-center rounded-full bg-accent text-xl text-black opacity-0 transition duration-500 group-hover:opacity-100"
+            className="absolute right-5 top-5 grid h-12 w-12 place-items-center rounded-full bg-[linear-gradient(135deg,#00e5ff,#ff2e4d)] text-xl text-white opacity-0 transition duration-500 group-hover:opacity-100"
             aria-hidden
           >
             ↗
@@ -177,7 +177,7 @@ export default function Home() {
             className="pointer-events-none absolute inset-0"
             style={{
               backgroundImage:
-                "linear-gradient(rgba(255,255,255,0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.045) 1px, transparent 1px)",
+                "linear-gradient(rgba(0,229,255,0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(41,121,255,0.07) 1px, transparent 1px)",
               backgroundSize: "72px 72px",
               maskImage: "radial-gradient(ellipse 90% 70% at 50% 0%, #000 55%, transparent 100%)",
               WebkitMaskImage: "radial-gradient(ellipse 90% 70% at 50% 0%, #000 55%, transparent 100%)",
@@ -185,7 +185,15 @@ export default function Home() {
             aria-hidden
           />
           <div
-            className="pointer-events-none absolute -top-40 right-[-10%] h-[560px] w-[560px] rounded-full bg-accent/15 blur-[140px]"
+            className="pointer-events-none absolute -top-40 right-[-10%] h-[560px] w-[560px] rounded-full bg-neonblue/25 blur-[140px]"
+            aria-hidden
+          />
+          <div
+            className="pointer-events-none absolute left-[-12%] top-64 h-[440px] w-[440px] rounded-full bg-neonred/20 blur-[150px]"
+            aria-hidden
+          />
+          <div
+            className="pointer-events-none absolute bottom-0 left-1/3 h-[380px] w-[520px] rounded-full bg-accent/15 blur-[150px]"
             aria-hidden
           />
 
@@ -211,13 +219,13 @@ export default function Home() {
                     <span className="block text-[clamp(4rem,13vw,11.5rem)]">Noor</span>
                     <span className="block text-[clamp(4rem,13vw,11.5rem)]">
                       <span className="outline-text">Sultan</span>
-                      <span className="text-accent">.</span>
+                      <span className="text-neonred">.</span>
                     </span>
                   </h1>
                 </Reveal>
                 <Reveal delay={0.12}>
                   <p className="mt-8 font-serif text-3xl italic leading-tight text-neutral-200 sm:text-4xl">
-                    Full-stack developer <span className="text-accent">&amp;</span> designer
+                    Full-stack developer <span className="text-neonred">&amp;</span> designer
                   </p>
                   <p className="mt-6 max-w-xl text-lg leading-relaxed text-neutral-400">
                     I design and build websites that are fast, secure and built to convert — WordPress, Shopify,
@@ -229,7 +237,7 @@ export default function Home() {
                   <div className="mt-10 flex flex-wrap items-center gap-4">
                     <a
                       href="#work"
-                      className="group inline-flex items-center gap-2 rounded-full bg-accent px-8 py-4 text-[15px] font-semibold text-black transition hover:-translate-y-0.5"
+                      className="group inline-flex items-center gap-2 rounded-full bg-[linear-gradient(90deg,#00e5ff,#2979ff_55%,#ff2e4d)] px-8 py-4 text-[15px] font-semibold text-white shadow-[0_0_36px_rgba(41,121,255,0.45)] transition hover:-translate-y-0.5"
                     >
                       Explore my work
                       <span className="transition-transform group-hover:translate-y-0.5" aria-hidden>
@@ -247,7 +255,7 @@ export default function Home() {
               </div>
 
               <Reveal delay={0.15} className="relative mx-auto w-full max-w-[360px]">
-                <div className="absolute -inset-3 rounded-t-[999px] rounded-b-[32px] border border-accent/40" aria-hidden />
+                <div className="absolute -inset-3 rounded-t-[999px] rounded-b-[32px] border border-accent/60 shadow-[0_0_50px_rgba(0,229,255,0.25)]" aria-hidden />
                 <div className="group relative aspect-[4/5] overflow-hidden rounded-t-[999px] rounded-b-[24px] bg-neutral-800">
                   <Image
                     src="/portrait.png"
@@ -264,7 +272,7 @@ export default function Home() {
                   </div>
                 </div>
                 <div
-                  className="spin-slow absolute -left-8 -top-8 hidden h-28 w-28 place-items-center rounded-full bg-accent text-center font-mono text-[10px] font-bold uppercase leading-relaxed tracking-[0.18em] text-black sm:grid"
+                  className="spin-slow absolute -left-8 -top-8 hidden h-28 w-28 place-items-center rounded-full bg-[linear-gradient(135deg,#00e5ff,#2979ff_55%,#ff2e4d)] text-center font-mono text-[10px] font-bold uppercase leading-relaxed tracking-[0.18em] text-white shadow-[0_0_36px_rgba(255,46,77,0.45)] sm:grid"
                   aria-hidden
                 >
                   Build · Secure ·<br />
@@ -295,14 +303,14 @@ export default function Home() {
         </section>
 
         {/* ------------------------------------------------ TICKER */}
-        <div className="relative -rotate-1 border-y border-black bg-accent py-3.5" aria-hidden>
+        <div className="relative -rotate-1 border-y border-white/20 bg-[linear-gradient(90deg,#00e5ff,#2979ff_45%,#ff2e4d)] py-3.5 shadow-[0_0_44px_rgba(41,121,255,0.4)]" aria-hidden>
           <div className="marquee-track">
             {[0, 1].map((copy) => (
               <div key={copy} className="flex shrink-0 items-center">
                 {ticker.map((t) => (
                   <span
                     key={`${copy}-${t}`}
-                    className="flex items-center gap-6 pr-6 text-sm font-bold uppercase tracking-[0.14em] text-black"
+                    className="flex items-center gap-6 pr-6 text-sm font-bold uppercase tracking-[0.14em] text-white"
                   >
                     {t} <span aria-hidden>✦</span>
                   </span>
@@ -329,19 +337,19 @@ export default function Home() {
             <Reveal delay={0.08}>
               <Link
                 href="/projects"
-                className="group flex h-full min-h-[280px] flex-col justify-between rounded-[28px] border border-accent/40 bg-accent/[0.04] p-8 transition hover:bg-accent hover:text-black sm:p-10"
+                className="group flex h-full min-h-[280px] flex-col justify-between rounded-[28px] border border-accent/40 bg-[linear-gradient(150deg,rgba(0,229,255,0.1),rgba(41,121,255,0.08)_45%,rgba(255,46,77,0.12))] p-8 transition hover:border-neonred/70 hover:shadow-[0_0_44px_rgba(255,46,77,0.3)] sm:p-10"
               >
-                <span className="font-mono text-xs uppercase tracking-[0.22em] text-accent transition group-hover:text-black">
+                <span className="font-mono text-xs uppercase tracking-[0.22em] text-accent transition group-hover:text-white">
                   The full archive
                 </span>
                 <span>
-                  <span className="block text-6xl font-medium tracking-tight text-white transition group-hover:text-black sm:text-7xl">
+                  <span className="block text-6xl font-medium tracking-tight text-white transition group-hover:text-white sm:text-7xl">
                     {clientProjects.length}+
                   </span>
-                  <span className="mt-3 block max-w-xs text-lg text-neutral-400 transition group-hover:text-black/70">
+                  <span className="mt-3 block max-w-xs text-lg text-neutral-400 transition group-hover:text-white/70">
                     projects across WordPress, Shopify, HubSpot, GoHighLevel and custom builds.
                   </span>
-                  <span className="mt-8 inline-flex items-center gap-2 text-[15px] font-semibold text-white transition group-hover:text-black">
+                  <span className="mt-8 inline-flex items-center gap-2 text-[15px] font-semibold text-white transition group-hover:text-white">
                     View all projects
                     <span className="transition-transform group-hover:translate-x-1" aria-hidden>
                       →
@@ -362,7 +370,7 @@ export default function Home() {
                 <h2 className="max-w-3xl text-5xl font-medium leading-[1.02] tracking-[-0.03em] text-white sm:text-7xl">
                   One developer.
                   <br />
-                  <span className="font-serif font-normal italic text-accent">Every layer</span> of the stack.
+                  <span className="font-serif font-normal italic text-neonred">Every layer</span> of the stack.
                 </h2>
               </Reveal>
               <Reveal delay={0.1}>
@@ -376,11 +384,11 @@ export default function Home() {
             <div className="mt-16 grid gap-5 md:grid-cols-2 lg:grid-cols-6">
               {capabilities.map((c, i) => (
                 <Reveal key={c.n} delay={i * 0.05} className={c.span}>
-                  <article className="group flex h-full flex-col rounded-[28px] border border-white/10 bg-bg p-8 transition duration-500 hover:-translate-y-1 hover:border-accent/60 sm:p-10">
+                  <article className="group flex h-full flex-col rounded-[28px] border border-white/10 bg-bg p-8 transition duration-500 hover:-translate-y-1 hover:border-neonred/60 hover:shadow-[0_0_36px_rgba(255,46,77,0.22)] sm:p-10">
                     <div className="flex items-center justify-between">
                       <span className="font-mono text-sm text-accent">{c.n}</span>
                       <span
-                        className="grid h-10 w-10 place-items-center rounded-full border border-white/15 text-white transition group-hover:border-accent group-hover:bg-accent group-hover:text-black"
+                        className="grid h-10 w-10 place-items-center rounded-full border border-white/15 text-white transition group-hover:border-accent group-hover:bg-accent group-hover:text-white"
                         aria-hidden
                       >
                         ↗
@@ -402,7 +410,7 @@ export default function Home() {
                 </Reveal>
               ))}
               <Reveal delay={0.25} className="lg:col-span-6">
-                <div className="flex flex-wrap items-center justify-between gap-6 rounded-[28px] bg-accent p-8 text-black sm:p-10">
+                <div className="flex flex-wrap items-center justify-between gap-6 rounded-[28px] bg-[linear-gradient(92deg,#00b8d9,#2979ff_48%,#ff2e4d)] p-8 text-white shadow-[0_0_50px_rgba(41,121,255,0.4)] sm:p-10">
                   <p className="max-w-2xl text-3xl font-medium leading-tight tracking-tight sm:text-4xl">
                     Site hacked, slow, or simply not converting?
                   </p>
@@ -424,7 +432,7 @@ export default function Home() {
           <Reveal delay={0.05}>
             <p className="mt-10 max-w-5xl text-4xl font-medium leading-[1.15] tracking-[-0.02em] text-white sm:text-6xl">
               Most developers build websites. I build them,{" "}
-              <span className="font-serif font-normal italic text-accent">design</span> them, secure them — and keep
+              <span className="font-serif font-normal italic text-neonred">design</span> them, secure them — and keep
               them standing when it matters most.
             </p>
           </Reveal>
@@ -468,8 +476,8 @@ export default function Home() {
                       <p className="mt-1.5 text-neutral-400">{e.company}</p>
                     </div>
                     {e.current ? (
-                      <span className="inline-flex w-fit items-center gap-2 rounded-full bg-accent px-4 py-1.5 text-xs font-bold uppercase tracking-[0.14em] text-black">
-                        <span className="h-1.5 w-1.5 rounded-full bg-black" /> Current
+                      <span className="inline-flex w-fit items-center gap-2 rounded-full bg-[linear-gradient(90deg,#00e5ff,#ff2e4d)] px-4 py-1.5 text-xs font-bold uppercase tracking-[0.14em] text-white">
+                        <span className="h-1.5 w-1.5 rounded-full bg-white" /> Current
                       </span>
                     ) : (
                       <span className="hidden font-mono text-sm text-neutral-600 md:block" aria-hidden>
@@ -506,7 +514,7 @@ export default function Home() {
         {/* ------------------------------------------------ CTA */}
         <section className="relative overflow-hidden border-t border-white/10">
           <div
-            className="pointer-events-none absolute left-1/2 top-0 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-accent/15 blur-[140px]"
+            className="pointer-events-none absolute left-1/2 top-0 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-neonblue/25 blur-[140px]"
             aria-hidden
           />
           <div className="relative mx-auto max-w-7xl px-5 py-28 text-center sm:px-8 sm:py-40">
@@ -515,7 +523,7 @@ export default function Home() {
               <h2 className="mt-10 font-medium uppercase leading-[0.9] tracking-[-0.035em] text-white">
                 <span className="block text-[clamp(3.5rem,11vw,10rem)]">Let&apos;s build</span>
                 <span className="block text-[clamp(3.5rem,11vw,10rem)]">
-                  <span className="font-serif font-normal normal-case italic text-accent">something</span>{" "}
+                  <span className="neon-text font-serif font-normal normal-case italic">something</span>{" "}
                   <span className="outline-text">great</span>
                 </span>
               </h2>
@@ -528,7 +536,7 @@ export default function Home() {
               <div className="mt-12 flex flex-wrap items-center justify-center gap-4">
                 <a
                   href={`mailto:${profile.email}`}
-                  className="inline-flex items-center gap-2 rounded-full bg-accent px-9 py-4 text-[15px] font-semibold text-black transition hover:-translate-y-0.5"
+                  className="inline-flex items-center gap-2 rounded-full bg-[linear-gradient(90deg,#00e5ff,#2979ff_55%,#ff2e4d)] px-9 py-4 text-[15px] font-semibold text-white shadow-[0_0_40px_rgba(255,46,77,0.4)] transition hover:-translate-y-0.5"
                 >
                   {profile.email} ↗
                 </a>
