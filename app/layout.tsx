@@ -13,7 +13,7 @@ const serif = Instrument_Serif({
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap" });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://noorsultan.dev"),
+  metadataBase: new URL("https://noorsultandev.vercel.app"),
   title: "Noor Sultan — Full-Stack Developer & Graphic / UI Designer",
   description:
     "Noor Sultan is a Lahore-based full-stack developer and designer building fast, secure, high-converting websites: WordPress, Shopify, GoHighLevel, HubSpot and custom React builds, plus hacked-site recovery and website security.",
