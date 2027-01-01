@@ -185,15 +185,15 @@ export default function Home() {
             aria-hidden
           />
           <div
-            className="pointer-events-none absolute -top-40 right-[-10%] h-[560px] w-[560px] rounded-full bg-neonblue/25 blur-[140px]"
+            className="pointer-events-none absolute -top-40 right-[-10%] h-[560px] w-[560px] rounded-full bg-neonblue/50 blur-[130px]"
             aria-hidden
           />
           <div
-            className="pointer-events-none absolute left-[-12%] top-64 h-[440px] w-[440px] rounded-full bg-neonred/20 blur-[150px]"
+            className="pointer-events-none absolute left-[-12%] top-64 h-[440px] w-[440px] rounded-full bg-neonred/45 blur-[140px]"
             aria-hidden
           />
           <div
-            className="pointer-events-none absolute bottom-0 left-1/3 h-[380px] w-[520px] rounded-full bg-accent/15 blur-[150px]"
+            className="pointer-events-none absolute bottom-0 left-1/3 h-[380px] w-[520px] rounded-full bg-accent/35 blur-[140px]"
             aria-hidden
           />
 
@@ -216,10 +216,10 @@ export default function Home() {
               <div>
                 <Reveal delay={0.05}>
                   <h1 className="font-medium uppercase leading-[0.88] tracking-[-0.035em] text-white">
-                    <span className="block text-[clamp(4rem,13vw,11.5rem)]">Noor</span>
+                    <span className="block text-[clamp(4rem,13vw,11.5rem)] [text-shadow:0_0_26px_rgba(0,229,255,0.55),0_0_80px_rgba(41,121,255,0.5)]">Noor</span>
                     <span className="block text-[clamp(4rem,13vw,11.5rem)]">
                       <span className="outline-text">Sultan</span>
-                      <span className="text-neonred">.</span>
+                      <span className="text-neonred [text-shadow:0_0_22px_rgba(255,46,77,0.95),0_0_60px_rgba(255,46,77,0.7)]">.</span>
                     </span>
                   </h1>
                 </Reveal>
@@ -237,7 +237,7 @@ export default function Home() {
                   <div className="mt-10 flex flex-wrap items-center gap-4">
                     <a
                       href="#work"
-                      className="group inline-flex items-center gap-2 rounded-full bg-[linear-gradient(90deg,#00e5ff,#2979ff_55%,#ff2e4d)] px-8 py-4 text-[15px] font-semibold text-white shadow-[0_0_36px_rgba(41,121,255,0.45)] transition hover:-translate-y-0.5"
+                      className="group inline-flex items-center gap-2 rounded-full bg-[linear-gradient(90deg,#00e5ff,#2979ff_55%,#ff2e4d)] px-8 py-4 text-[15px] font-semibold text-white shadow-[0_0_28px_rgba(0,229,255,0.75),0_0_64px_rgba(255,46,77,0.55)] transition hover:-translate-y-0.5"
                     >
                       Explore my work
                       <span className="transition-transform group-hover:translate-y-0.5" aria-hidden>
@@ -255,7 +255,7 @@ export default function Home() {
               </div>
 
               <Reveal delay={0.15} className="relative mx-auto w-full max-w-[360px]">
-                <div className="absolute -inset-3 rounded-t-[999px] rounded-b-[32px] border border-accent/60 shadow-[0_0_50px_rgba(0,229,255,0.25)]" aria-hidden />
+                <div className="absolute -inset-3 rounded-t-[999px] rounded-b-[32px] border border-accent/60 shadow-[0_0_34px_rgba(0,229,255,0.65),0_0_84px_rgba(41,121,255,0.5)]" aria-hidden />
                 <div className="group relative aspect-[4/5] overflow-hidden rounded-t-[999px] rounded-b-[24px] bg-neutral-800">
                   <Image
                     src="/portrait.png"
@@ -272,7 +272,7 @@ export default function Home() {
                   </div>
                 </div>
                 <div
-                  className="spin-slow absolute -left-8 -top-8 hidden h-28 w-28 place-items-center rounded-full bg-[linear-gradient(135deg,#00e5ff,#2979ff_55%,#ff2e4d)] text-center font-mono text-[10px] font-bold uppercase leading-relaxed tracking-[0.18em] text-white shadow-[0_0_36px_rgba(255,46,77,0.45)] sm:grid"
+                  className="spin-slow absolute -left-8 -top-8 hidden h-28 w-28 place-items-center rounded-full bg-[linear-gradient(135deg,#00e5ff,#2979ff_55%,#ff2e4d)] text-center font-mono text-[10px] font-bold uppercase leading-relaxed tracking-[0.18em] text-white shadow-[0_0_30px_rgba(255,46,77,0.85),0_0_70px_rgba(41,121,255,0.6)] sm:grid"
                   aria-hidden
                 >
                   Build · Secure ·<br />
@@ -303,7 +303,7 @@ export default function Home() {
         </section>
 
         {/* ------------------------------------------------ TICKER */}
-        <div className="relative -rotate-1 border-y border-white/20 bg-[linear-gradient(90deg,#00e5ff,#2979ff_45%,#ff2e4d)] py-3.5 shadow-[0_0_44px_rgba(41,121,255,0.4)]" aria-hidden>
+        <div className="relative -rotate-1 border-y border-white/20 bg-[linear-gradient(90deg,#00e5ff,#2979ff_45%,#ff2e4d)] py-3.5 shadow-[0_0_34px_rgba(0,229,255,0.65),0_0_80px_rgba(255,46,77,0.55)]" aria-hidden>
           <div className="marquee-track">
             {[0, 1].map((copy) => (
               <div key={copy} className="flex shrink-0 items-center">
@@ -337,7 +337,7 @@ export default function Home() {
             <Reveal delay={0.08}>
               <Link
                 href="/projects"
-                className="group flex h-full min-h-[280px] flex-col justify-between rounded-[28px] border border-accent/40 bg-[linear-gradient(150deg,rgba(0,229,255,0.1),rgba(41,121,255,0.08)_45%,rgba(255,46,77,0.12))] p-8 transition hover:border-neonred/70 hover:shadow-[0_0_44px_rgba(255,46,77,0.3)] sm:p-10"
+                className="group flex h-full min-h-[280px] flex-col justify-between rounded-[28px] border border-accent/40 bg-[linear-gradient(150deg,rgba(0,229,255,0.1),rgba(41,121,255,0.08)_45%,rgba(255,46,77,0.12))] p-8 transition hover:border-neonred/70 hover:shadow-[0_0_38px_rgba(255,46,77,0.65),0_0_84px_rgba(41,121,255,0.5)] sm:p-10"
               >
                 <span className="font-mono text-xs uppercase tracking-[0.22em] text-accent transition group-hover:text-white">
                   The full archive
@@ -384,7 +384,7 @@ export default function Home() {
             <div className="mt-16 grid gap-5 md:grid-cols-2 lg:grid-cols-6">
               {capabilities.map((c, i) => (
                 <Reveal key={c.n} delay={i * 0.05} className={c.span}>
-                  <article className="group flex h-full flex-col rounded-[28px] border border-white/10 bg-bg p-8 transition duration-500 hover:-translate-y-1 hover:border-neonred/60 hover:shadow-[0_0_36px_rgba(255,46,77,0.22)] sm:p-10">
+                  <article className="group flex h-full flex-col rounded-[28px] border border-white/10 bg-bg p-8 transition duration-500 hover:-translate-y-1 hover:border-neonred/60 hover:shadow-[0_0_34px_rgba(255,46,77,0.6),0_0_76px_rgba(0,229,255,0.45)] sm:p-10">
                     <div className="flex items-center justify-between">
                       <span className="font-mono text-sm text-accent">{c.n}</span>
                       <span
@@ -410,7 +410,7 @@ export default function Home() {
                 </Reveal>
               ))}
               <Reveal delay={0.25} className="lg:col-span-6">
-                <div className="flex flex-wrap items-center justify-between gap-6 rounded-[28px] bg-[linear-gradient(92deg,#00b8d9,#2979ff_48%,#ff2e4d)] p-8 text-white shadow-[0_0_50px_rgba(41,121,255,0.4)] sm:p-10">
+                <div className="flex flex-wrap items-center justify-between gap-6 rounded-[28px] bg-[linear-gradient(92deg,#00b8d9,#2979ff_48%,#ff2e4d)] p-8 text-white shadow-[0_0_40px_rgba(41,121,255,0.75),0_0_90px_rgba(255,46,77,0.55)] sm:p-10">
                   <p className="max-w-2xl text-3xl font-medium leading-tight tracking-tight sm:text-4xl">
                     Site hacked, slow, or simply not converting?
                   </p>
@@ -514,7 +514,7 @@ export default function Home() {
         {/* ------------------------------------------------ CTA */}
         <section className="relative overflow-hidden border-t border-white/10">
           <div
-            className="pointer-events-none absolute left-1/2 top-0 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-neonblue/25 blur-[140px]"
+            className="pointer-events-none absolute left-1/2 top-0 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-neonblue/50 blur-[130px]"
             aria-hidden
           />
           <div className="relative mx-auto max-w-7xl px-5 py-28 text-center sm:px-8 sm:py-40">
@@ -536,7 +536,7 @@ export default function Home() {
               <div className="mt-12 flex flex-wrap items-center justify-center gap-4">
                 <a
                   href={`mailto:${profile.email}`}
-                  className="inline-flex items-center gap-2 rounded-full bg-[linear-gradient(90deg,#00e5ff,#2979ff_55%,#ff2e4d)] px-9 py-4 text-[15px] font-semibold text-white shadow-[0_0_40px_rgba(255,46,77,0.4)] transition hover:-translate-y-0.5"
+                  className="inline-flex items-center gap-2 rounded-full bg-[linear-gradient(90deg,#00e5ff,#2979ff_55%,#ff2e4d)] px-9 py-4 text-[15px] font-semibold text-white shadow-[0_0_32px_rgba(0,229,255,0.75),0_0_76px_rgba(255,46,77,0.7)] transition hover:-translate-y-0.5"
                 >
                   {profile.email} ↗
                 </a>
