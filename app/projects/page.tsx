@@ -19,10 +19,10 @@ export default function ProjectsPage() {
       <main id="top">
         <section className="mx-auto max-w-6xl px-5 pb-24 pt-36 sm:px-8 sm:pb-32 sm:pt-44">
           <Reveal>
-            <Link href="/" className="text-sm text-neutral-500 transition-colors hover:text-white">
+            <Link href="/" className="block w-fit text-sm text-neutral-400 transition-colors hover:text-accent">
               ← Back to home
             </Link>
-            <p className="mt-10 font-mono text-xs uppercase tracking-[0.2em] text-neutral-500">
+            <p className="mt-10 flex w-fit items-center gap-2 rounded-full border border-accent/40 bg-accent/10 px-4 py-1.5 font-mono text-xs uppercase tracking-[0.2em] text-accent">
               <span className="text-accent">{clientProjects.length}</span> — Projects
             </p>
             <h1 className="mt-4 max-w-4xl text-5xl font-medium leading-none tracking-[-0.03em] text-white sm:text-7xl">

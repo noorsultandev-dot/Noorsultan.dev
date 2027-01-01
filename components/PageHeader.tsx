@@ -11,10 +11,10 @@ export default function PageHeader({ label, intro, children }: { label: string; 
       <div className="pointer-events-none absolute left-[-10%] top-40 h-[340px] w-[420px] rounded-full bg-neonred/30 blur-[150px]" aria-hidden />
       <div className="relative mx-auto max-w-6xl px-5 pb-14 pt-36 sm:px-8 sm:pb-20 sm:pt-44">
         <Reveal>
-          <Link href="/" className="text-sm text-neutral-400 transition-colors hover:text-accent">
+          <Link href="/" className="block w-fit text-sm text-neutral-400 transition-colors hover:text-accent">
             ← Back to home
           </Link>
-          <p className="mt-10 inline-flex items-center gap-2 rounded-full border border-accent/40 bg-accent/10 px-4 py-1.5 font-mono text-xs uppercase tracking-[0.2em] text-accent">
+          <p className="mt-10 flex w-fit items-center gap-2 rounded-full border border-accent/40 bg-accent/10 px-4 py-1.5 font-mono text-xs uppercase tracking-[0.2em] text-accent">
             <span className="pulse-dot h-1.5 w-1.5 rounded-full bg-accent" /> {label}
           </p>
           <h1 className="mt-6 max-w-4xl text-5xl font-semibold leading-[0.98] tracking-[-0.03em] text-white [text-shadow:0_0_34px_rgba(41,121,255,0.45)] sm:text-7xl">
